@@ -1,6 +1,6 @@
 {
   "KNS": {
-    "Kh?i 1": [
+    "Khối 1": [
       {
         "tenBai": "Kỹ năng kết bạn",
         "soTiet": 2,
@@ -102,7 +102,7 @@
         ]
       },
       {
-        "tenBai": "Trí tưởng tượng bay xa",
+        "tenBai": "Kỹ năng giữ an toàn khi ở nhà",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -254,7 +254,7 @@
         ]
       }
     ],
-    "Kh?i 2": [
+    "Khối 2": [
       {
         "tenBai": "Kỹ năng tự chuẩn bị sách vở đồ dùng học tập đến trường",
         "soTiet": 2,
@@ -356,7 +356,7 @@
         ]
       },
       {
-        "tenBai": "An toàn khi tham gia các hoạt động vận động",
+        "tenBai": "Kỹ năng tham gia giao thông an toàn",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -382,7 +382,7 @@
         ]
       },
       {
-        "tenBai": "Kỹ năng ứng xử lịch sự khi ra ngoài",
+        "tenBai": "Kỹ năng tự bảo vệ sức khỏe thể chất",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -508,7 +508,7 @@
         ]
       }
     ],
-    "Kh?i 3": [
+    "Khối 3": [
       {
         "tenBai": "Kỹ năng quản lý cảm xúc",
         "soTiet": 2,
@@ -610,7 +610,7 @@
         ]
       },
       {
-        "tenBai": "Sáng tạo bứt phá",
+        "tenBai": "Kỹ năng giúp đỡ bố mẹ làm việc nhà",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -649,7 +649,7 @@
         ]
       },
       {
-        "tenBai": "Kỹ năng giúp đỡ bố mẹ làm việc nhà",
+        "tenBai": "Kỹ năng đọc sách hiệu quả",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -688,7 +688,7 @@
         ]
       },
       {
-        "tenBai": "Kỹ năng ứng xử lịch sự",
+        "tenBai": "Kỹ năng an toàn khi ngồi trên xe máy, xe ô tô",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -736,7 +736,7 @@
         ]
       },
       {
-        "tenBai": "Kỹ năng đi xe đạp an toàn",
+        "tenBai": "Em học sống xanh - Tiết kiệm nước",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -762,7 +762,7 @@
         ]
       }
     ],
-    "Kh?i 4": [
+    "Khối 4": [
       {
         "tenBai": "Kỹ năng ra quyết định thông minh",
         "soTiet": 2,
@@ -864,7 +864,7 @@
         ]
       },
       {
-        "tenBai": "Thói quen tốt trong học tập",
+        "tenBai": "Những phẩm chất của em",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -903,7 +903,7 @@
         ]
       },
       {
-        "tenBai": "Kỹ năng ứng xử văn minh nơi công cộng",
+        "tenBai": "Gia đình yêu thương",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1016,7 +1016,7 @@
         ]
       }
     ],
-    "Kh?i 5": [
+    "Khối 5": [
       {
         "tenBai": "Kỹ năng hợp tác",
         "soTiet": 2,
@@ -1118,7 +1118,7 @@
         ]
       },
       {
-        "tenBai": "Tập trung để học tốt",
+        "tenBai": "Kỹ năng phòng tránh đuối nước",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1144,7 +1144,7 @@
         ]
       },
       {
-        "tenBai": "Kỹ năng tôn trọng tài sản chung",
+        "tenBai": "Kỹ năng xác định mục tiêu",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1183,7 +1183,7 @@
         ]
       },
       {
-        "tenBai": "Suy luận thông minh",
+        "tenBai": "Vượt qua khủng hoảng tuổi dậy thì",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1196,7 +1196,7 @@
         ]
       },
       {
-        "tenBai": "Hành động tử tế mỗi ngày",
+        "tenBai": "Tập trung để học tốt",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1272,7 +1272,7 @@
     ]
   },
   "STEM": {
-    "Kh?i 1": [
+    "Khối 1": [
       {
         "tenBai": "Dụng cụ xác định hướng gió",
         "soTiet": 3,
@@ -1399,7 +1399,7 @@
         ]
       },
       {
-        "tenBai": "Chiếc ô tô bằng vỏ chai nhựa",
+        "tenBai": "Cốc xoay Toán học",
         "soTiet": 3,
         "tiet": 3,
         "cacTiet": [
@@ -1414,7 +1414,7 @@
         ]
       },
       {
-        "tenBai": "Khám phá thế giới thực vật",
+        "tenBai": "Chiếc ô tô bằng vỏ chai nhựa",
         "soTiet": 3,
         "tiet": 3,
         "cacTiet": [
@@ -1451,7 +1451,7 @@
         ]
       },
       {
-        "tenBai": "Công viên nổi",
+        "tenBai": "Thước tách gộp",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1464,7 +1464,7 @@
         ]
       },
       {
-        "tenBai": "Thể giới sắc màu",
+        "tenBai": "Công viên nổi",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1477,7 +1477,7 @@
         ]
       },
       {
-        "tenBai": "Kẹp gỗ sáng tạo",
+        "tenBai": "Đồng hồ 12 giờ",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1490,7 +1490,7 @@
         ]
       }
     ],
-    "Kh?i 2": [
+    "Khối 2": [
       {
         "tenBai": "Kính xem phim 3D",
         "soTiet": 3,
@@ -1632,7 +1632,7 @@
         ]
       },
       {
-        "tenBai": "Sáng chế đồ chơi",
+        "tenBai": "Tàu hỏa",
         "soTiet": 3,
         "tiet": 3,
         "cacTiet": [
@@ -1669,7 +1669,7 @@
         ]
       },
       {
-        "tenBai": "Bàn tay Robot",
+        "tenBai": "Hộp bút đa năng",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1682,7 +1682,7 @@
         ]
       },
       {
-        "tenBai": "Mô hình nông trại vui vẻ",
+        "tenBai": "Bàn tay Robot",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1695,7 +1695,7 @@
         ]
       },
       {
-        "tenBai": "Mô hình khinh khí cầu",
+        "tenBai": "Sổ tay gia đình yêu thương",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1708,7 +1708,7 @@
         ]
       }
     ],
-    "Kh?i 3": [
+    "Khối 3": [
       {
         "tenBai": "Mô hình máy bay trực thăng",
         "soTiet": 3,
@@ -1850,7 +1850,7 @@
         ]
       },
       {
-        "tenBai": "Mô hình động vật sáng tạo",
+        "tenBai": "Mô hình hệ mặt trời",
         "soTiet": 3,
         "tiet": 3,
         "cacTiet": [
@@ -1900,7 +1900,7 @@
         ]
       },
       {
-        "tenBai": "Cơ quan trong cơ thể người",
+        "tenBai": "Mô hình các cơ quan trong cơ thể người",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1913,7 +1913,7 @@
         ]
       },
       {
-        "tenBai": "Mô hình giếng nước",
+        "tenBai": "La bàn đơn giản",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -1926,7 +1926,7 @@
         ]
       }
     ],
-    "Kh?i 4": [
+    "Khối 4": [
       {
         "tenBai": "Chong chóng quay bằng nhiệt",
         "soTiet": 3,
@@ -2118,7 +2118,7 @@
         ]
       },
       {
-        "tenBai": "Mê cung bi lăn",
+        "tenBai": "Hình tứ giác biến hóa",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2131,7 +2131,7 @@
         ]
       },
       {
-        "tenBai": "Mô hình vệ tinh radar",
+        "tenBai": "Chuỗi thức ăn trong tự nhiên",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2144,7 +2144,7 @@
         ]
       }
     ],
-    "Kh?i 5": [
+    "Khối 5": [
       {
         "tenBai": "Nước rửa tay khô diệt khuẩn",
         "soTiet": 3,
@@ -2286,7 +2286,7 @@
         ]
       },
       {
-        "tenBai": "Mô hình đá bóng mini",
+        "tenBai": "Hệ thống điện gió",
         "soTiet": 3,
         "tiet": 3,
         "cacTiet": [
@@ -2323,7 +2323,7 @@
         ]
       },
       {
-        "tenBai": "Văn minh Ai Cập",
+        "tenBai": "Tangram 3D",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2364,7 +2364,7 @@
     ]
   },
   "CDS": {
-    "Kh?i 1": [
+    "Khối 1": [
       {
         "tenBai": "Sử dụng máy tính",
         "soTiet": 2,
@@ -2392,7 +2392,7 @@
         ]
       },
       {
-        "tenBai": "Khám phá về mạng internet",
+        "tenBai": "Khám phá về mạng Internet",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2579,7 +2579,7 @@
         ]
       },
       {
-        "tenBai": "Tìm hiểu Trí tuệ nhân tạo AI",
+        "tenBai": "Làm quen với Tư duy lập trình",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2592,7 +2592,7 @@
         ]
       },
       {
-        "tenBai": "An toàn khi xem phim ảnh trên mạng",
+        "tenBai": "Tìm hiểu Trí tuệ nhân tạo AI",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2605,7 +2605,7 @@
         ]
       },
       {
-        "tenBai": "Giải quyết vấn đề bằng công nghệ",
+        "tenBai": "Tư duy lập trình - Di chuyển",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2618,7 +2618,7 @@
         ]
       }
     ],
-    "Kh?i 2": [
+    "Khối 2": [
       {
         "tenBai": "Sử dụng thiết bị số",
         "soTiet": 2,
@@ -2720,7 +2720,7 @@
         ]
       },
       {
-        "tenBai": "Học tập trên internet",
+        "tenBai": "Học tập trên Internet",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2859,7 +2859,7 @@
         ]
       },
       {
-        "tenBai": "Giải quyết vấn đề bằng công nghệ",
+        "tenBai": "Lập trình cho Robot",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -2872,7 +2872,7 @@
         ]
       }
     ],
-    "Kh?i 3": [
+    "Khối 3": [
       {
         "tenBai": "Khám phá dữ liệu số",
         "soTiet": 2,
@@ -3039,7 +3039,7 @@
         ]
       },
       {
-        "tenBai": "Ứng xử khi gặp tin xấu, tiêu cực",
+        "tenBai": "Tạo bài trình chiếu",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3052,7 +3052,7 @@
         ]
       },
       {
-        "tenBai": "Ứng xử trong phòng máy tính",
+        "tenBai": "Tư duy lập trình",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3100,7 +3100,7 @@
         ]
       },
       {
-        "tenBai": "Quyền và trách nhiệm của công dân trên nền tảng số",
+        "tenBai": "Tư duy lập trình - Vòng lặp",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3113,7 +3113,7 @@
         ]
       },
       {
-        "tenBai": "Định hướng nghề nghiệp trong thế giới số",
+        "tenBai": "Tư duy lập trình - Ong làm mật rẽ nhánh",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3126,7 +3126,7 @@
         ]
       }
     ],
-    "Kh?i 4": [
+    "Khối 4": [
       {
         "tenBai": "Sức hút của thiết bị số với con người",
         "soTiet": 2,
@@ -3293,7 +3293,7 @@
         ]
       },
       {
-        "tenBai": "Ứng xử khi gặp tin xấu, tiêu cực",
+        "tenBai": "Kỹ năng trình bày văn bản và hình ảnh sáng tạo",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3367,7 +3367,7 @@
         ]
       },
       {
-        "tenBai": "Định hướng nghề nghiệp trong thế giới số",
+        "tenBai": "Điều khiển rô-bốt di chuyển",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3380,7 +3380,7 @@
         ]
       }
     ],
-    "Kh?i 5": [
+    "Khối 5": [
       {
         "tenBai": "Phương tiện truyền thông số",
         "soTiet": 2,
@@ -3434,7 +3434,7 @@
         ]
       },
       {
-        "tenBai": "Kỹ năng tìm kiếm và xử lý thông tin trên internet",
+        "tenBai": "Kỹ năng tìm kiếm và xử lý thông tin trên Internet",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3608,7 +3608,7 @@
         ]
       },
       {
-        "tenBai": "Quyền và trách nhiệm của công dân trên nền tảng số",
+        "tenBai": "Tư duy lập trình",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
@@ -3621,7 +3621,7 @@
         ]
       },
       {
-        "tenBai": "Định hướng nghề nghiệp trong thế giới số",
+        "tenBai": "Tư duy lập trình - Quạ nhặt sỏi",
         "soTiet": 2,
         "tiet": 2,
         "cacTiet": [
