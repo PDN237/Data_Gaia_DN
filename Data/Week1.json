@@ -807,7 +807,7 @@
   {
     "maGV": "DN025",
     "hoTen": "NGUYỄN PHƯƠNG UYÊN",
-    "tongSoTiet": 23,
+    "tongSoTiet": 26,
     "tietDay": [
       {
         "truong": "TH - THCS Hòa Bình, điểm TH Tam Phước 4 - Biên Hoà",
@@ -951,6 +951,20 @@
       },
       {
         "truong": "TH - THCS Hòa Bình, điểm TH Tam Phước 4 - Biên Hoà",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ TƯ",
+        "ngay": "16/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h50",
+        "mon": "KNS",
+        "lop": "3/15",
+        "ghiChu": "Bù  24/11",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH - THCS Hòa Bình, điểm TH Tam Phước 4 - Biên Hoà",
         "tiet": "Tiết 4",
         "tietSo": 4,
         "buoi": "Sáng",
@@ -1046,6 +1060,34 @@
         "lop": "1/2",
         "ghiChu": "Bù  20/11",
         "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "17/12/2026",
+        "gioBatDau": "13H15",
+        "gioKetThuc": "",
+        "mon": "STEM",
+        "lop": "Khối 6.1\n(6A1-6A3)",
+        "ghiChu": "Phòng 8a4",
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "17/12/2026",
+        "gioBatDau": "",
+        "gioKetThuc": "14H45",
+        "mon": "STEM",
+        "lop": "Khối 6.1\n(6A1-6A3)",
+        "ghiChu": "Khai giảng: 15/10\nDạy 2 tiết\nliên tục",
+        "loaiLich": "Lịch chính"
       },
       {
         "truong": "TH Phước Tân, điểm TH Tân Cang - Biên Hoà",
@@ -1668,7 +1710,7 @@
   {
     "maGV": "DN041",
     "hoTen": "NGUYỄN HỮU HOÀNG GIANG",
-    "tongSoTiet": 19,
+    "tongSoTiet": 22,
     "tietDay": [
       {
         "truong": "TH Bình Đa, điểm chính - Biên Hoà",
@@ -1935,13 +1977,55 @@
         "lop": "3/1",
         "ghiChu": "HỌC  CM ÁNH",
         "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "3/2",
+        "ghiChu": null,
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "9h10",
+        "gioKetThuc": "9h45",
+        "mon": "",
+        "lop": "2/5",
+        "ghiChu": null,
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 4",
+        "tietSo": 4,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "9h50",
+        "gioKetThuc": "10h25",
+        "mon": "",
+        "lop": "2/6",
+        "ghiChu": null,
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
       }
     ]
   },
   {
     "maGV": "DN058",
     "hoTen": "BÙI THỊ LAN ANH",
-    "tongSoTiet": 19,
+    "tongSoTiet": 23,
     "tietDay": [
       {
         "truong": "TH Phước Tân, điểm TH Tân Mai 2 - Biên Hoà",
@@ -2208,6 +2292,62 @@
         "lop": "2C6",
         "ghiChu": null,
         "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "17/12/2026",
+        "gioBatDau": "13H15",
+        "gioKetThuc": "",
+        "mon": "STEM",
+        "lop": "Khối 7(7A1-7A7)",
+        "ghiChu": "Phòng 8A6",
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH Bình Đa, điểm chính - Biên Hoà",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "17/12/2026",
+        "gioBatDau": "14h25",
+        "gioKetThuc": "15h00",
+        "mon": "KNS",
+        "lop": "1/6",
+        "ghiChu": "DT CTV Thủy",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "17/12/2026",
+        "gioBatDau": "",
+        "gioKetThuc": "14H45",
+        "mon": "STEM",
+        "lop": "Khối 7(7A1-7A7)",
+        "ghiChu": "Khai giảng: 15/10\nDạy 2 tiết\nliên tục",
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH Bình Đa, điểm chính - Biên Hoà",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "17/12/2026",
+        "gioBatDau": "15h35",
+        "gioKetThuc": "16h10",
+        "mon": "KNS",
+        "lop": "2/10",
+        "ghiChu": null,
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
       }
     ]
   },
@@ -3404,7 +3544,7 @@
   {
     "maGV": "DN073",
     "hoTen": "PHÙNG THỊ LINH",
-    "tongSoTiet": 21,
+    "tongSoTiet": 24,
     "tietDay": [
       {
         "truong": "TH-THCS Tân Hạnh - Biên Hòa",
@@ -3655,6 +3795,48 @@
         "gioKetThuc": "16h10",
         "mon": "KNS",
         "lop": "5/6",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 1",
+        "tietSo": 1,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "7h30",
+        "gioKetThuc": "8h05",
+        "mon": "",
+        "lop": "2/3",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "9h10",
+        "gioKetThuc": "9h45",
+        "mon": "",
+        "lop": "2/1",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 4",
+        "tietSo": 4,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "9h50",
+        "gioKetThuc": "10h25",
+        "mon": "",
+        "lop": "2/2",
         "ghiChu": null,
         "loaiLich": "Lịch chính"
       },
@@ -4307,7 +4489,7 @@
   {
     "maGV": "DN081",
     "hoTen": "NGUYỄN THỊ THANH THẢO",
-    "tongSoTiet": 22,
+    "tongSoTiet": 23,
     "tietDay": [
       {
         "truong": "TH Phước Tân, điểm TH Phước Tân 2 - Biên Hoà",
@@ -4492,7 +4674,7 @@
         "loaiLich": "Lịch chính"
       },
       {
-        "truong": "TH Bình Đa, điểm chính - Biên Hoà",
+        "truong": "TH Bình Đa, điểm TH Trần Quốc Tuấn - Biên Hoà",
         "tiet": "Tiết 3",
         "tietSo": 3,
         "buoi": "Chiều",
@@ -4501,8 +4683,8 @@
         "gioBatDau": "15h35",
         "gioKetThuc": "16h10",
         "mon": "KNS",
-        "lop": "5/9",
-        "ghiChu": "BG  CTV Ngân",
+        "lop": "1/9",
+        "ghiChu": "DT CTV  Thủy",
         "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
       },
       {
@@ -4545,6 +4727,20 @@
         "mon": "KNS",
         "lop": "3/5",
         "ghiChu": null,
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "2/4",
+        "ghiChu": "Học CM Trang",
         "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
       },
       {
@@ -4622,7 +4818,7 @@
   {
     "maGV": "DN083",
     "hoTen": "PHẠM NGỌC ÁNH",
-    "tongSoTiet": 20,
+    "tongSoTiet": 23,
     "tietDay": [
       {
         "truong": "TH Quang Vinh, điểm TH Nguyễn Khắc Hiếu - Biên Hoà",
@@ -4903,6 +5099,48 @@
         "lop": "3/1",
         "ghiChu": "NL Thảo",
         "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "3/2",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "9h10",
+        "gioKetThuc": "9h45",
+        "mon": "",
+        "lop": "2/5",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 4",
+        "tietSo": 4,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "9h50",
+        "gioKetThuc": "10h25",
+        "mon": "",
+        "lop": "2/6",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
       }
     ]
   },
@@ -5154,7 +5392,7 @@
   {
     "maGV": "DN087",
     "hoTen": "NGUYỄN THỊ PHƯƠNG TRANG",
-    "tongSoTiet": 17,
+    "tongSoTiet": 18,
     "tietDay": [
       {
         "truong": "TH Phước Tân, điểm TH Phước Tân 2 - Biên Hoà",
@@ -5364,6 +5602,20 @@
         "mon": "KNS",
         "lop": "3/5",
         "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "18/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "2/4",
+        "ghiChu": "NL  Phùng Linh",
         "loaiLich": "Lịch chính"
       },
       {
@@ -6315,7 +6567,7 @@
         "gioKetThuc": "16h10",
         "mon": "KNS",
         "lop": "1/9",
-        "ghiChu": null,
+        "ghiChu": "Thảo  DT",
         "loaiLich": "Lịch chính"
       },
       {
@@ -6329,7 +6581,7 @@
         "gioKetThuc": "15h00",
         "mon": "KNS",
         "lop": "1/6",
-        "ghiChu": "NL  Lê Quyên",
+        "ghiChu": "Lanh Anh DT",
         "loaiLich": "Lịch chính"
       },
       {

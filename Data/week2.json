@@ -2,8 +2,22 @@
   {
     "maGV": "DN019",
     "hoTen": "NGUYỄN THỊ HOÀNG OANH",
-    "tongSoTiet": 19,
+    "tongSoTiet": 21,
     "tietDay": [
+      {
+        "truong": "THCS LÝ TỰ TRỌNG - P. LONG BÌNH, TP. ĐỒNG NAI",
+        "tiet": "Tiết 1",
+        "tietSo": 1,
+        "buoi": "Sáng",
+        "thu": "THỨ HAI",
+        "ngay": "07/12/2026",
+        "gioBatDau": "7h00",
+        "gioKetThuc": "7h45",
+        "mon": "",
+        "lop": "CÙNG EM VỮNG BƯỚC AN TOÀN TRÊN KHÔNG GIAN MẠNG KẾT HỢP ĐỊNH HƯỚNG TRIỂN KHAI KNS",
+        "ghiChu": "XV9R+G8V, Long Bình, Đồng Nai",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
       {
         "truong": "TH-THCS Tân Hạnh - Biên Hòa",
         "tiet": "Tiết 1",
@@ -255,6 +269,20 @@
         "lop": "2.1",
         "ghiChu": "NL  Hoàng Hân",
         "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "2/4",
+        "ghiChu": "DG  Phương Trang",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
       },
       {
         "truong": "TH TÂN ĐÔNG HIỆP B - DĨ AN",
@@ -779,7 +807,7 @@
   {
     "maGV": "DN025",
     "hoTen": "NGUYỄN PHƯƠNG UYÊN",
-    "tongSoTiet": 26,
+    "tongSoTiet": 28,
     "tietDay": [
       {
         "truong": "TH - THCS Hòa Bình, điểm TH Tam Phước 4 - Biên Hoà",
@@ -1006,6 +1034,34 @@
         "loaiLich": "Lịch chính"
       },
       {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "10/12/2026",
+        "gioBatDau": "13H15",
+        "gioKetThuc": "",
+        "mon": "STEM",
+        "lop": "Khối 6.1\n(6A1-6A3)",
+        "ghiChu": "Phòng 8a4",
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "10/12/2026",
+        "gioBatDau": "",
+        "gioKetThuc": "14H45",
+        "mon": "STEM",
+        "lop": "Khối 6.1\n(6A1-6A3)",
+        "ghiChu": "Khai giảng: 15/10\nDạy 2 tiết\nliên tục",
+        "loaiLich": "Lịch chính"
+      },
+      {
         "truong": "TH Phước Tân, điểm TH Tân Cang - Biên Hoà",
         "tiet": "Tiết 1",
         "tietSo": 1,
@@ -1150,8 +1206,22 @@
   {
     "maGV": "DN034",
     "hoTen": "ĐẶNG TRẦN VÂN NGỌC ÁNH LY",
-    "tongSoTiet": 20,
+    "tongSoTiet": 21,
     "tietDay": [
+      {
+        "truong": "THCS LÝ TỰ TRỌNG - P. LONG BÌNH, TP. ĐỒNG NAI",
+        "tiet": "Tiết 5",
+        "tietSo": 5,
+        "buoi": "Chiều",
+        "thu": "THỨ HAI",
+        "ngay": "07/12/2026",
+        "gioBatDau": "16h20",
+        "gioKetThuc": "17h05",
+        "mon": "",
+        "lop": "CÙNG EM VỮNG BƯỚC AN TOÀN TRÊN KHÔNG GIAN MẠNG KẾT HỢP ĐỊNH HƯỚNG TRIỂN KHAI KNS",
+        "ghiChu": "XV9R+G8V, Long Bình, Đồng Nai",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
       {
         "truong": "TH Phước Tân, điểm TH Phước Tân 2 - Biên Hoà",
         "tiet": "Tiết 1",
@@ -1437,7 +1507,7 @@
   {
     "maGV": "DN035",
     "hoTen": "LÊ THỊ QUYÊN",
-    "tongSoTiet": 20,
+    "tongSoTiet": 22,
     "tietDay": [
       {
         "truong": "TH Bình Đa, điểm chính - Biên Hoà",
@@ -1661,6 +1731,34 @@
         "mon": "KNS",
         "lop": "3/1",
         "ghiChu": "Học  CM Ánh",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "3/2",
+        "ghiChu": null,
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "9h10",
+        "gioKetThuc": "9h45",
+        "mon": "",
+        "lop": "2/5",
+        "ghiChu": null,
         "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
       },
       {
@@ -1969,7 +2067,7 @@
   {
     "maGV": "DN058",
     "hoTen": "BÙI THỊ LAN ANH",
-    "tongSoTiet": 19,
+    "tongSoTiet": 21,
     "tietDay": [
       {
         "truong": "TH Phước Tân, điểm TH Tân Mai 2 - Biên Hoà",
@@ -2236,6 +2334,34 @@
         "lop": "2C6",
         "ghiChu": null,
         "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "10/12/2026",
+        "gioBatDau": "13H15",
+        "gioKetThuc": "",
+        "mon": "STEM",
+        "lop": "Khối 7(7A1-7A7)",
+        "ghiChu": "Phòng 8A6",
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH - THCS Vĩnh Phú - Bình Dương",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Chiều",
+        "thu": "THỨ NĂM",
+        "ngay": "10/12/2026",
+        "gioBatDau": "",
+        "gioKetThuc": "14H45",
+        "mon": "STEM",
+        "lop": "Khối 7(7A1-7A7)",
+        "ghiChu": "Khai giảng: 15/10\nDạy 2 tiết\nliên tục",
+        "loaiLich": "Lịch chính"
       }
     ]
   },
@@ -2501,8 +2627,22 @@
   {
     "maGV": "DN060",
     "hoTen": "TRƯƠNG NGỌC DUYÊN",
-    "tongSoTiet": 17,
+    "tongSoTiet": 18,
     "tietDay": [
+      {
+        "truong": "THCS LÝ TỰ TRỌNG - P. LONG BÌNH, TP. ĐỒNG NAI",
+        "tiet": "Tiết 1",
+        "tietSo": 1,
+        "buoi": "Sáng",
+        "thu": "THỨ HAI",
+        "ngay": "07/12/2026",
+        "gioBatDau": "7h00",
+        "gioKetThuc": "7h45",
+        "mon": "",
+        "lop": "CÙNG EM VỮNG BƯỚC AN TOÀN TRÊN KHÔNG GIAN MẠNG KẾT HỢP ĐỊNH HƯỚNG TRIỂN KHAI KNS",
+        "ghiChu": "XV9R+G8V, Long Bình, Đồng Nai",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
       {
         "truong": "TH Nguyễn Thị Sáu, CS2 - Biên Hoà",
         "tiet": "Tiết 1",
@@ -3474,8 +3614,22 @@
   {
     "maGV": "DN073",
     "hoTen": "PHÙNG THỊ LINH",
-    "tongSoTiet": 19,
+    "tongSoTiet": 23,
     "tietDay": [
+      {
+        "truong": "THCS LÝ TỰ TRỌNG - P. LONG BÌNH, TP. ĐỒNG NAI",
+        "tiet": "Tiết 1",
+        "tietSo": 1,
+        "buoi": "Sáng",
+        "thu": "THỨ HAI",
+        "ngay": "07/12/2026",
+        "gioBatDau": "7h00",
+        "gioKetThuc": "7h45",
+        "mon": "",
+        "lop": "CÙNG EM VỮNG BƯỚC AN TOÀN TRÊN KHÔNG GIAN MẠNG KẾT HỢP ĐỊNH HƯỚNG TRIỂN KHAI KNS",
+        "ghiChu": "XV9R+G8V, Long Bình, Đồng Nai",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
       {
         "truong": "TH-THCS Tân Hạnh - Biên Hòa",
         "tiet": "Tiết 1",
@@ -3701,6 +3855,48 @@
         "loaiLich": "Lịch chính"
       },
       {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 1",
+        "tietSo": 1,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "7h30",
+        "gioKetThuc": "8h05",
+        "mon": "",
+        "lop": "2/3",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "9h10",
+        "gioKetThuc": "9h45",
+        "mon": "",
+        "lop": "2/1",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 4",
+        "tietSo": 4,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "9h50",
+        "gioKetThuc": "10h25",
+        "mon": "",
+        "lop": "2/2",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
         "truong": "TH Phù Đổng, điểm TH Hoàng Hoa Thám - Biên Hoà",
         "tiet": "Tiết 1",
         "tietSo": 1,
@@ -3747,8 +3943,22 @@
   {
     "maGV": "DN080",
     "hoTen": "BẠCH THỊ TUYẾT ANH",
-    "tongSoTiet": 25,
+    "tongSoTiet": 26,
     "tietDay": [
+      {
+        "truong": "THCS LÝ TỰ TRỌNG - P. LONG BÌNH, TP. ĐỒNG NAI",
+        "tiet": "Tiết 1",
+        "tietSo": 1,
+        "buoi": "Sáng",
+        "thu": "THỨ HAI",
+        "ngay": "07/12/2026",
+        "gioBatDau": "7h00",
+        "gioKetThuc": "7h45",
+        "mon": "",
+        "lop": "CÙNG EM VỮNG BƯỚC AN TOÀN TRÊN KHÔNG GIAN MẠNG KẾT HỢP ĐỊNH HƯỚNG TRIỂN KHAI KNS",
+        "ghiChu": "XV9R+G8V, Long Bình, Đồng Nai",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
       {
         "truong": "TH Quang Vinh - điểm TH Nguyễn Khắc Hiếu - Biên Hoà",
         "tiet": "Tiết 2",
@@ -4706,7 +4916,7 @@
   {
     "maGV": "DN083",
     "hoTen": "PHẠM NGỌC ÁNH",
-    "tongSoTiet": 17,
+    "tongSoTiet": 20,
     "tietDay": [
       {
         "truong": "TH Quang Vinh, điểm TH Nguyễn Khắc Hiếu - Biên Hoà",
@@ -4944,6 +5154,48 @@
         "mon": "KNS",
         "lop": "3/1",
         "ghiChu": "NL Thảo",
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "3/2",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 3",
+        "tietSo": 3,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "9h10",
+        "gioKetThuc": "9h45",
+        "mon": "",
+        "lop": "2/5",
+        "ghiChu": null,
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 4",
+        "tietSo": 4,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "9h50",
+        "gioKetThuc": "10h25",
+        "mon": "",
+        "lop": "2/6",
+        "ghiChu": null,
         "loaiLich": "Lịch chính"
       }
     ]
@@ -5238,7 +5490,7 @@
   {
     "maGV": "DN087",
     "hoTen": "NGUYỄN THỊ PHƯƠNG TRANG",
-    "tongSoTiet": 17,
+    "tongSoTiet": 18,
     "tietDay": [
       {
         "truong": "TH Phước Tân, điểm TH Phước Tân 2 - Biên Hoà",
@@ -5452,6 +5704,20 @@
       },
       {
         "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "2/4",
+        "ghiChu": "NL  Phùng Linh",
+        "loaiLich": "Lịch chính"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
         "tiet": "Tiết 3",
         "tietSo": 3,
         "buoi": "Sáng",
@@ -5483,7 +5749,7 @@
   {
     "maGV": "DN094",
     "hoTen": "NGUYỄN NGỌC THANH TRÚC",
-    "tongSoTiet": 26,
+    "tongSoTiet": 27,
     "tietDay": [
       {
         "truong": "TH Phù Đổng, điểm chính - Biên Hòa",
@@ -5725,6 +5991,20 @@
       },
       {
         "truong": "TH-THCS Tân Hạnh - Biên Hòa",
+        "tiet": "Tiết 2",
+        "tietSo": 2,
+        "buoi": "Sáng",
+        "thu": "THỨ SÁU",
+        "ngay": "11/12/2026",
+        "gioBatDau": "8h10",
+        "gioKetThuc": "8h45",
+        "mon": "",
+        "lop": "2/4",
+        "ghiChu": null,
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
+      {
+        "truong": "TH-THCS Tân Hạnh - Biên Hòa",
         "tiet": "Tiết 3",
         "tietSo": 3,
         "buoi": "Sáng",
@@ -5854,8 +6134,22 @@
   {
     "maGV": "DN095",
     "hoTen": "PHÙNG THỊ TRANG",
-    "tongSoTiet": 20,
+    "tongSoTiet": 21,
     "tietDay": [
+      {
+        "truong": "THCS LÝ TỰ TRỌNG - P. LONG BÌNH, TP. ĐỒNG NAI",
+        "tiet": "Tiết 5",
+        "tietSo": 5,
+        "buoi": "Chiều",
+        "thu": "THỨ HAI",
+        "ngay": "07/12/2026",
+        "gioBatDau": "16h20",
+        "gioKetThuc": "17h05",
+        "mon": "",
+        "lop": "CÙNG EM VỮNG BƯỚC AN TOÀN TRÊN KHÔNG GIAN MẠNG KẾT HỢP ĐỊNH HƯỚNG TRIỂN KHAI KNS",
+        "ghiChu": "XV9R+G8V, Long Bình, Đồng Nai",
+        "loaiLich": "Dạy bù, dạy thay, hỗ trợ, chuyên đề"
+      },
       {
         "truong": "TH Phước Tân, điểm TH Tân Mai 2 - Biên Hoà",
         "tiet": "Tiết 1",
