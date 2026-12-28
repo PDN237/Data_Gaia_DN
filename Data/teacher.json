@@ -1,190 +1,331 @@
 [
   {
     "maGV": "DN007",
-    "hoTen": "TẠ THỊ PHƯỢNG"
+    "hoTen": "TẠ THỊ PHƯỢNG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "GV107",
-    "hoTen": "HUỲNH THỊ THANH HƯƠNG"
+    "hoTen": "HUỲNH THỊ THANH HƯƠNG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN018",
-    "hoTen": "NGUYỄN TRÀ MY"
+    "hoTen": "NGUYỄN TRÀ MY",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN019",
-    "hoTen": "NGUYỄN THỊ HOÀNG OANH"
+    "hoTen": "NGUYỄN THỊ HOÀNG OANH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN022",
-    "hoTen": "ĐINH THỊ QUYÊN"
+    "hoTen": "ĐINH THỊ QUYÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN023",
-    "hoTen": "ĐẶNG THỊ CHIẾN"
+    "hoTen": "ĐẶNG THỊ CHIẾN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN025",
-    "hoTen": "NGUYỄN PHƯƠNG UYÊN"
+    "hoTen": "NGUYỄN PHƯƠNG UYÊN",
+    "IsDisplay": false,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN026",
-    "hoTen": "ĐỖ THỊ NGÂN"
+    "hoTen": "ĐỖ THỊ NGÂN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN034",
-    "hoTen": "ĐẶNG TRẦN VÂN NGỌC ÁNH LY"
+    "hoTen": "ĐẶNG TRẦN VÂN NGỌC ÁNH LY",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN035",
-    "hoTen": "LÊ THỊ QUYÊN"
+    "hoTen": "LÊ THỊ QUYÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN039",
-    "hoTen": "NGUYỄN THỊ THU HƯƠNG"
+    "hoTen": "NGUYỄN THỊ THU HƯƠNG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN041",
-    "hoTen": "NGUYỄN HỮU HOÀNG GIANG"
+    "hoTen": "NGUYỄN HỮU HOÀNG GIANG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN055",
-    "hoTen": "PHẠM THỊ THẢO"
+    "hoTen": "PHẠM THỊ THẢO",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN058",
-    "hoTen": "BÙI THỊ LAN ANH"
+    "hoTen": "BÙI THỊ LAN ANH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN059",
-    "hoTen": "NGUYỄN YẾN VY"
+    "hoTen": "NGUYỄN YẾN VY",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN060",
-    "hoTen": "TRƯƠNG NGỌC DUYÊN"
+    "hoTen": "TRƯƠNG NGỌC DUYÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN063",
-    "hoTen": "TẠ NGUYỄN KHÁNH TIÊN"
+    "hoTen": "TẠ NGUYỄN KHÁNH TIÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN066",
-    "hoTen": "NGUYỄN THỊ CẨM TIÊN"
+    "hoTen": "NGUYỄN THỊ CẨM TIÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN073",
-    "hoTen": "PHÙNG THỊ LINH"
+    "hoTen": "PHÙNG THỊ LINH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN080",
-    "hoTen": "BẠCH THỊ TUYẾT ANH"
+    "hoTen": "BẠCH THỊ TUYẾT ANH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "GV1088",
-    "hoTen": "PHẠM THÚY HÀ"
+    "hoTen": "PHẠM THÚY HÀ",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN081",
-    "hoTen": "NGUYỄN THỊ THANH THẢO"
+    "hoTen": "NGUYỄN THỊ THANH THẢO",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN083",
-    "hoTen": "PHẠM NGỌC ÁNH"
+    "hoTen": "PHẠM NGỌC ÁNH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN085",
-    "hoTen": "HUỲNH PHÚC DUYÊN"
+    "hoTen": "HUỲNH PHÚC DUYÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN087",
-    "hoTen": "NGUYỄN THỊ PHƯƠNG TRANG"
+    "hoTen": "NGUYỄN THỊ PHƯƠNG TRANG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN092",
-    "hoTen": "DIỆP THIÊN TRANG"
+    "hoTen": "DIỆP THIÊN TRANG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN093",
-    "hoTen": "PHẠM ĐÌNH NGUYÊN"
+    "hoTen": "PHẠM ĐÌNH NGUYÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN094",
-    "hoTen": "NGUYỄN NGỌC THANH TRÚC"
+    "hoTen": "NGUYỄN NGỌC THANH TRÚC",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN095",
-    "hoTen": "PHÙNG THỊ TRANG"
+    "hoTen": "PHÙNG THỊ TRANG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN096",
-    "hoTen": "NGUYỄN THỊ MỸ DUYÊN"
+    "hoTen": "NGUYỄN THỊ MỸ DUYÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN097",
-    "hoTen": "NGUYỄN THU THUỶ"
+    "hoTen": "NGUYỄN THU THUỶ",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN098",
-    "hoTen": "QUÁCH THỊ HỒNG NGỌC"
+    "hoTen": "QUÁCH THỊ HỒNG NGỌC",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN099",
-    "hoTen": "NGUYỄN NGỌC BẢO NGÂN"
+    "hoTen": "NGUYỄN NGỌC BẢO NGÂN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN100",
-    "hoTen": "ĐINH THỊ MINH NGUYỆT"
+    "hoTen": "ĐINH THỊ MINH NGUYỆT",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN11",
-    "hoTen": "VŨ PHẠM NGỌC ANH"
+    "hoTen": "VŨ PHẠM NGỌC ANH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN03",
-    "hoTen": "NGUYỄN ANH TUẤN"
+    "hoTen": "NGUYỄN ANH TUẤN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN10",
-    "hoTen": "PHẠM NGỌC QUỲNH NHƯ"
+    "hoTen": "PHẠM NGỌC QUỲNH NHƯ",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN15",
-    "hoTen": "NGUYỄN THU THUỶ"
+    "hoTen": "NGUYỄN THU THUỶ",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN16",
-    "hoTen": "NGUYỄN NGỌC BẢO NGÂN"
+    "hoTen": "NGUYỄN NGỌC BẢO NGÂN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN17",
-    "hoTen": "ĐINH THỊ MINH NGUYỆT"
+    "hoTen": "ĐINH THỊ MINH NGUYỆT",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN18",
-    "hoTen": "HOÀNG NGỌC ANH"
+    "hoTen": "HOÀNG NGỌC ANH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN21",
-    "hoTen": "BÙI THỊ HOÀN"
+    "hoTen": "BÙI THỊ HOÀN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN19",
-    "hoTen": "PHẠM ĐÌNH NGUYÊN"
+    "hoTen": "PHẠM ĐÌNH NGUYÊN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "CTVDN20",
-    "hoTen": "HUỲNH THỊ THANH HƯƠNG"
+    "hoTen": "HUỲNH THỊ THANH HƯƠNG",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN101",
-    "hoTen": "HOÀNG NGỌC ANH"
+    "hoTen": "HOÀNG NGỌC ANH",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN102",
-    "hoTen": "VÕ THỊ MINH TRÂN"
+    "hoTen": "VÕ THỊ MINH TRÂN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   },
   {
     "maGV": "DN103",
-    "hoTen": "MAI THỊ LÊ HIỀN"
+    "hoTen": "MAI THỊ LÊ HIỀN",
+    "IsDisplay": true,
+    "IsPaied": true,
+    "ISCompelete": true
   }
 ]
