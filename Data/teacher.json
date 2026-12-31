@@ -157,7 +157,7 @@
     "maGV": "DN083",
     "hoTen": "PHẠM NGỌC ÁNH",
     "IsDisplay": true,
-    "IsPaied": false,
+    "IsPaied": true,
     "ISCompelete": true
   },
   {
@@ -318,7 +318,7 @@
     "maGV": "DN102",
     "hoTen": "VÕ THỊ MINH TRÂN",
     "IsDisplay": true,
-    "IsPaied": false,
+    "IsPaied": true,
     "ISCompelete": true
   },
   {
